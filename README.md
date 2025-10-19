@@ -1,16 +1,57 @@
-# React + Vite
+# 📰 NewsApp - React News Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and feature-rich **React News Application** that fetches real-time news from **NewsAPI**. This app is built for full-stack enthusiasts and students to explore, read, and bookmark news from various categories and countries.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Features
 
-## React Compiler
+- **Top Headlines & Featured News**  
+  Displays the latest news and highlights featured articles.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Search Functionality**  
+  Search for news by keywords.
 
-## Expanding the ESLint configuration
+- **Category & Country Filter**  
+  Filter news by categories: Business, Sports, Health, Technology, etc.  
+  Switch between countries: US, India, UK, Australia, etc.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Sort by**  
+  Sort articles by **Latest**, **Relevancy**, or **Popularity**.
+
+- **Bookmark Articles**  
+  Save articles for later reading using localStorage.
+
+- **Pagination**  
+  Navigate through pages of news easily.
+
+- **Dark/Light Mode Toggle**  
+  Switch between dark and light themes.
+
+- **Responsive Design**  
+  Optimized for mobile, tablet, and desktop screens.
+
+- **Share on Social Media**  
+  Share articles on **Twitter**, **WhatsApp**, and **Facebook** directly.
+
+- **Error Handling**  
+  Shows "No data available" for missing title, image, or description.
+
+---
+
+## 💻 Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS  
+- **API:** [NewsAPI](https://newsapi.org/)  
+- **State Management:** React Hooks (useState, useEffect, useCallback)  
+- **Utilities:** Lodash (debounce), localStorage for bookmarks  
+- **Version Control:** Git & GitHub
+
+---
+
+## 🚀 Getting Started
+
+### **1. Clone the repo**
+```bash
+git clone https://github.com/<your-username>/news-app.git
+cd news-app
